@@ -1,0 +1,3 @@
+# Normalizar line endings al hacer checkout en Windows
+* text=auto eol=lf
+*.bat text eol=crlf

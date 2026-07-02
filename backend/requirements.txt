@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic-settings
+python-dotenv
+python-multipart
+chromadb
+networkx
+ollama
+google-genai
